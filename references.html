@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>麦弗逊独立悬架实物依据</title>
+<style>
+  :root{--ink:#1d2b2a;--scale:#5c6f6a;--line:#d8e2de;--accent:#14532d}
+  *{box-sizing:border-box}
+  body{margin:0;background:#eef3f1;color:var(--ink);
+    font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif}
+  header{background:#123a3a;color:#eaf4f0}
+  .wrap{width:min(880px,100%);margin:auto;padding:14px clamp(16px,4vw,48px);
+    display:flex;justify-content:space-between;align-items:center}
+  .wrap a{color:#bfe3d8;text-decoration:none;font-size:14px}
+  .source-document{width:min(880px,100%);margin:auto;padding:32px clamp(16px,4vw,48px) 48px;background:white}
+  .source-document h1{font-size:30px;margin:0}
+  .source-document>p{margin-top:6px;color:var(--scale)}
+  .source-topic{padding:22px 0;border-top:1px solid var(--line);scroll-margin-top:12px}
+  .source-topic h2{font-size:20px;line-height:1.45;margin:0 0 8px}
+  .source-topic h3{font-size:16px;margin:20px 0 6px}
+  .source-topic p{font-size:15px;line-height:1.7}
+  .source-links{padding:0;list-style:none;margin:14px 0}
+  .source-links li{border-top:1px solid #e1e8e4}
+  .source-links a{display:block;padding:9px 0;line-height:1.5;color:#175e4c;
+    text-decoration:underline;text-decoration-thickness:1px}
+  .source-scope{padding:10px 14px;border-left:3px solid #87a79b;background:#f1f5f2}
+  .source-scope strong{display:block;font-size:13px;color:#3d6458;margin-bottom:4px}
+  .source-topic table{width:100%;border-collapse:collapse;margin:16px 0 8px;font-size:14px}
+  .source-topic th,.source-topic td{padding:7px 6px;text-align:left;border-bottom:1px solid #d2ddda;vertical-align:top}
+  .source-topic th{background:#eef3ef}
+  .source-detail{font-size:14px;color:var(--scale)}
+  @media(max-width:640px){.source-document h1{font-size:24px}
+    .source-topic th,.source-topic td{padding:5px 3px;font-size:13px}}
+  @media print{header{display:none}.source-document{width:100%;padding:0}}
+</style>
+</head>
+<body class="sources-page">
+<header><div class="wrap nav"><strong>底盘技术实验室</strong><a href="index.html">返回悬架实验</a></div></header>
+<main class="source-document">
+<h1>麦弗逊独立悬架实物依据</h1>
+<p>2021 款比亚迪秦 PLUS EV，前置前驱，左前轮，前轮胎 215/55 R17</p>
+
+<section class="source-topic" id="vehicle">
+<h2>为什么选比亚迪秦</h2>
+<p>本课题的三个候选车型中，只有比亚迪秦的前悬架是麦弗逊式。特斯拉 Model 3 与 Model Y 均为前双叉臂、后多连杆；秦 PLUS EV 为前麦弗逊、后多连杆，秦 PLUS DM-i 为前麦弗逊、后扭力梁。例车定为秦 PLUS EV，是因为教材项目三正有「比亚迪秦 PLUS EV 前减震器总成」一节，支柱的分解顺序与连接关系有现成依据。</p>
+<ul class="source-links">
+<li><a href="https://www.autohome.com.cn/advice/202104/1135878.html?pvareaid=2023231" target="_blank" rel="noopener noreferrer">汽车之家 · 秦 PLUS EV 图说，前麦弗逊式独立悬架</a></li>
+<li><a href="https://www.autohome.com.cn/drive/202104/1140222-all.html?pvareaid=2023231" target="_blank" rel="noopener noreferrer">汽车之家 · 秦 PLUS DM-i 试驾，前麦弗逊、后扭力梁</a></li>
+<li><a href="https://www.bitauto.com/ask/100116587552/" target="_blank" rel="noopener noreferrer">易车 · Model 3 / Model Y 前双叉臂、后多连杆</a></li>
+</ul>
+<table>
+<tr><th>车型</th><th>前悬架</th><th>后悬架</th><th>本课题</th></tr>
+<tr><td>特斯拉 Model 3</td><td>双叉臂独立悬架</td><td>多连杆独立悬架</td><td>不是麦弗逊</td></tr>
+<tr><td>特斯拉 Model Y</td><td>双叉臂独立悬架</td><td>多连杆独立悬架</td><td>不是麦弗逊</td></tr>
+<tr><td>比亚迪秦 PLUS EV / DM-i</td><td><strong>麦弗逊式独立悬架</strong></td><td>EV 多连杆 / DM-i 扭力梁</td><td><strong>选秦 PLUS 前悬架</strong></td></tr>
+</table>
+</section>
+
+<section class="source-topic" id="strut">
+<h2>减震器支柱总成</h2>
+<p>支柱的连接关系与分解顺序依据教材《新能源汽车底盘技术（项目式教程）》项目三「比亚迪秦 PLUS EV 前减震器总成」一节：上支承以 3 个螺母与车身减震塔连接，支柱下端以螺栓与转向节连接，横向稳定杆连接杆球头装在减震器支架上，支架上另有制动软管固定支架与轮速传感器线束支架。分解件依次为防尘盖、活塞杆螺母、上支承、轴承、防尘罩、弹簧、缓冲体、下缓冲垫。</p>
+<ul class="source-links">
+<li><a href="https://www.hxedu.com.cn/hxeduRes/simplecharacter/1780640783414.pdf" target="_blank" rel="noopener noreferrer">教材《新能源汽车底盘技术（项目式教程）》项目三 · 秦 PLUS EV 前减震器总成分解图</a></li>
+<li><a href="https://www.ecer.com/corp/uuuf9zt-automobile-sparesparts/gu4pag3p15-byd-spare-parts.html" target="_blank" rel="noopener noreferrer">秦 PLUS 零件目录 · 前减震器左 HAD-2905100 / 右 HAD-2905200（双筒式）、上支承 HAD-2905700、防尘罩 HADF-2905421</a></li>
+</ul>
+<p>弹簧圈数（约 4.6 圈）、大波纹防尘罩、下弹簧座带孔、下支架夹板两孔、上支承蓝盖与筒体蓝白标签，按实车减震器总成零件照片校正。减震器内部活塞与阀系未建模，缓冲体与防尘罩只示意外形；拆装扭矩值请查教材原文，本模型不标注。</p>
+
+<h3>下控制臂、球铰与转向节</h3>
+<p>前下控制臂为冲压钢板弯臂，球铰以 3 颗螺栓独立固定在臂端，后衬套竖置；转向节为高强度铸钢件，轮毂 5×114.3。冲压下摆臂与铸造转向节的说法来自秦 PLUS DM-i 底盘拆解报道，EV 是否完全同件待核。</p>
+<ul class="source-links">
+<li><a href="https://www.ecer.com/corp/uuuf9zt-automobile-sparesparts/gu4pag3p15-byd-spare-parts.html" target="_blank" rel="noopener noreferrer">秦 PLUS 零件目录 · 下控制臂左 DAEA-2904010 / 右 DAEA-2904020、球铰左 ST-2904300A / 右 ST-2904400A、轮毂 HAD-3103100</a></li>
+</ul>
+</section>
+
+<section class="source-topic" id="links">
+<h2>稳定杆、转向拉杆与半轴</h2>
+<p>横向稳定杆横贯左右，连接杆下端连杆身、上端球头连减震器支架；转向器为 EPS 电动助力，转向拉杆连接齿条与转向节臂，转向时车轮连同支柱绕主销轴线（上支承—球铰连线）转动。半轴经等速万向节连接电驱输出与轮毂，防尘套为多道波纹加两端卡箍。橙色线束为高压警示色，检修悬架前须按规程断电。</p>
+<ul class="source-links">
+<li><a href="https://www.ecer.com/corp/uuuf9zt-automobile-sparesparts/gu4pag3p15-byd-spare-parts.html" target="_blank" rel="noopener noreferrer">秦 PLUS 零件目录 · 横向稳定杆 HA2HE-2906010、连接杆 SEH-2906100、转向器 HAD-3401010（EPS 12V）、前制动软管 HAD-3561010A / 1020A</a></li>
+</ul>
+<p>下控制臂、球铰、转向拉杆、半轴与横向稳定杆按前置前驱麦弗逊悬架的通用连接关系建模；制动盘、制动钳、半轴为说明安装位置的周边件，细节从简。轮胎花纹为普通轿车胎样式，非秦 PLUS 原厂配胎（朝阳 / 佳通）的具体花纹。</p>
+
+<p class="source-scope"><strong>建模范围</strong>结构、零件构成与比例按实车零件照片和零件号校正；硬点坐标（支柱倾角、主销内倾、衬套位置）无公开测绘数据，模型按实车比例关系布置，不能凭照片编造。要做到与实车完全一致，需实车测量、维修手册定位参数或厂家三维数据。车轮跳动行程为演示夸大，不代表实车行程；零件号为秦 PLUS DM-i / EV 通用件目录所列。</p>
+
+<table>
+<tr><th>对象</th><th>依据或关系</th><th>件号 / 规格</th></tr>
+<tr><td>前减震器总成</td><td>双筒式，支柱下端螺栓连转向节</td><td>左 HAD-2905100 / 右 HAD-2905200</td></tr>
+<tr><td>上支承与防尘罩</td><td>上支承 3 螺母连车身</td><td>HAD-2905700 / HADF-2905421</td></tr>
+<tr><td>下控制臂与球铰</td><td>冲压弯臂，球铰 3 螺栓独立固定</td><td>DAEA-2904010 / ST-2904300A</td></tr>
+<tr><td>横向稳定杆与连接杆</td><td>连接杆球头装在减震器支架上</td><td>HA2HE-2906010 / SEH-2906100</td></tr>
+<tr><td>转向器</td><td>EPS 电动助力，拉杆推拉转向节臂</td><td>HAD-3401010</td></tr>
+<tr><td>车轮</td><td>轮毂 5×114.3</td><td>215/55 R17，外径约 668 mm</td></tr>
+</table>
+<p class="source-detail">教材对应页码待补充；硬点坐标待实车测绘后校正。</p>
+</section>
+</main>
+</body>
+</html>
